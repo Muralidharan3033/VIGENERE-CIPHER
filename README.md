@@ -67,7 +67,8 @@ int main() {
 ```
 
 ## OUTPUT:
-![Uploading image.png…]()
+<img width="1525" height="836" alt="image" src="https://github.com/user-attachments/assets/f1ea0c5b-fb61-404c-a32d-4d12783db441" />
+
 
 
 
